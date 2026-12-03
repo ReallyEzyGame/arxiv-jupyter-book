@@ -5,6 +5,12 @@
     <loc>http://localhost:3000</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/corpus-analysis</loc>
+    <loc>http://localhost:3000/milestone1-crawling</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/milestone2-parsing</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/milestone3-matching</loc>
   </url>
 </urlset>
