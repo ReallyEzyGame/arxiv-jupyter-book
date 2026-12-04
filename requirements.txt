@@ -7,3 +7,5 @@ ghp-import
 ipykernel
 pyarrow
 fastparquet
+mystmd
+pyplot

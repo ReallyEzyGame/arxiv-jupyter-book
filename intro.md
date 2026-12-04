@@ -1,63 +1,55 @@
-# arXiv Full-Text Corpus Engineering & Reference Matching
+---
+title: "Xây dựng Kho ngữ liệu toàn văn arXiv & Ghép nối tài liệu tham khảo"
+short_title: "Giới thiệu"
+---
+
+# Xây dựng Kho ngữ liệu toàn văn arXiv & Matching tài liệu tham khảo
 
 :::{note}
-**Document Version:** 1.0 (Milestone 1 Release)  
-**Course:** Introduction to Data Science — Faculty of Information Technology, University of Science, VNU-HCM (HCMUS)
+**Môn học:** Nhập môn Khoa học Dữ liệu — Khoa Công nghệ Thông tin, Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM (HCMUS)
 :::
 
-## Overview & Project Objectives
+## Tổng quan & Mục tiêu đồ án
 
-This Jupyter Book documents our end-to-end data engineering and machine learning pipeline built for the **Introduction to Data Science** course project. 
+Cuốn Jupyter Book này trình bày trọn vẹn quy trình kỹ thuật dữ liệu (Data Engineering) và học máy (Machine Learning) đầu–cuối cho đồ án môn **Nhập môn Khoa học Dữ liệu**.
 
-While traditional bibliometric studies on **arXiv** rely solely on abstract-level metadata or hard-to-parse PDF files, this project constructs a structured dataset directly from **full-text LaTeX source archives** across all revision versions of each publication. 
+Trong khi nhiều nghiên cứu thư mục truyền thống trên **arXiv** chỉ khai thác metadata tóm tắt, đồ án này xây dựng kho dữ liệu có cấu trúc trực tiếp từ **mã nguồn toàn văn LaTeX** trên mọi phiên bản chỉnh sửa của từng bài báo.
 
-Our primary objective is to take raw, unstructured academic preprints from discovery through hierarchical document parsing to an automated **Reference Matching Pipeline** evaluated using **Mean Reciprocal Rank at 5 ($\text{MRR}@5$)**.
+Mục tiêu trọng tâm là chuyển hóa các bản tiền ấn phẩm (preprints) thô, phi cấu trúc từ khâu thu thập, phân tích cú pháp cây phân cấp đến xây dựng **Pipeline Matching tài liệu tham khảo (Reference Matching)** hoàn toàn bằng học máy cổ điển, được đánh giá bằng chỉ số **Mean Reciprocal Rank @5 ($\text{MRR}@5$)**.
 
----
+## Lộ trình & 3 Milestone của đồ án
 
-## Project Roadmap & Milestones
+Đồ án được triển khai tích lũy qua ba giai đoạn liên kết chặt chẽ:
 
-The project is structured into three cumulative milestones:
+- **Milestone 1 — Thu thập dữ liệu & Phân tích kho ngữ liệu (`Crawling`):**  
+  Khám phá danh sách bài báo trong dải arXiv ID được giao, thu thập siêu dữ liệu bài báo và tài liệu tham khảo qua arXiv API và Semantic Scholar API, tải toàn bộ mã nguồn LaTeX của từng phiên bản (`v1` đến `vN`), lọc bỏ hình ảnh nhị phân ngay khi giải nén và đánh giá hiệu năng trên Google Colab (CPU-only).
+- **Milestone 2 — Phân tích cú pháp phân cấp & Chuẩn hóa (`Parsing`):**  
+  Gom đa tệp `.tex` đệ quy, phân tích thành cây cấu trúc phân cấp thống nhất (`elements` và `hierarchy`), chuẩn hóa văn bản cùng công thức toán học, chuyển đổi các chuỗi `\bibitem`/`.bib` thành bản ghi BibTeX chuẩn (`bibtex`) và khử trùng lặp hai mức xuyên phiên bản.
+- **Milestone 3 — Ghép nối tài liệu tham khảo (`Matching`):**  
+  Thiết kế và đánh giá pipeline học máy cổ điển (làm sạch, gán nhãn thủ công + tự động, xây dựng 36 đặc trưng cặp và 46 đặc trưng phân loại `has_match`, huấn luyện thang mô hình `B1/M3/M4/M5` kết hợp thuật toán gán tập thể Hungarian), đánh giá bằng $\text{MRR}@5$ và xuất bản bộ dữ liệu 6 bảng Parquet lên Hugging Face.
 
-- **Milestone 1 — Data Crawling & Corpus Analysis:**  
-  Discover papers within our assigned arXiv ID range, harvest paper and reference metadata via the arXiv API / OAI-PMH and Semantic Scholar, download every revision's (`v1` to `vN`) full-text LaTeX source bundle, and perform an exploratory statistical audit of the raw corpus.
-- **Milestone 2 — Hierarchical Parsing & Standardization:**  
-  Parse raw `.tex` and `.bbl` source files into a unified hierarchical document tree (`elements` and `hierarchy`), normalize mathematical and textual notation, convert raw `\bibitem` strings into standardized BibTeX records, and deduplicate content across paper revisions.
-- **Milestone 3 — Reference Matching Pipeline:**  
-  Design and evaluate a machine learning ranking pipeline—covering candidate generation, feature engineering, labeling, and modeling—to link unlabelled in-text/BibTeX citations to their ground-truth arXiv identifiers, scored via $\text{MRR}@5$.
+## Về bộ dữ liệu
 
----
+Phân vùng được giao của nhóm gồm **15.000 bài báo arXiv** (nhóm 3 thành viên, mỗi thành viên **5.000 bài báo**). Khác với các tập dữ liệu ảnh chụp một thời điểm, kho ngữ liệu của nhóm lưu giữ đầy đủ lịch sử chỉnh sửa theo chiều dọc của bài báo:
 
-## About the Dataset
+- **Độ phủ đa phiên bản:** Mọi phiên bản hiện có (`v1`, `v2`, ..., `vN`) được theo dõi độc lập để ghi nhận sự thay đổi về siêu dữ liệu, cấu trúc văn bản và danh mục tài liệu tham khảo theo thời gian.
+- **Mã nguồn toàn văn LaTeX:** Kho lưu trữ `.tar.gz` được giải nén vào các thư mục theo từng phiên bản (`data/raw/<arxiv_id>/v<k>/`) chỉ giữ lại `.tex`/`.bib` (giảm hơn 90% dung lượng so với bản gốc chứa hình ảnh).
 
-Our group's assigned partition covers **15,000 arXiv publications**( for a group of three with **5000 publications per student**). Unlike static single-snapshot datasets, our corpus captures the complete longitudinal revision history of every assigned paper:
+## Thành viên nhóm & Phân công công việc
 
-* **Multi-Version Coverage:** Every available revision (`v1`, `v2`, ..., `vN`) is tracked independently to capture metadata updates, structural edits, and bibliography growth over time.
-* **Full-Text LaTeX Sources:** Raw `.tar.gz` source trees are extracted into versioned directories (`latex_source_path`) alongside inline `\bibitem` reference strings (`raw_references`).
-* **Reproducible Analytics:** All summary tables and visualizations in this book are dynamically compiled from our processed dataset during the Jupyter Book build process.
+Đồ án được thực hiện bởi nhóm sinh viên **Khoa Công nghệ Thông tin, Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM**:
 
-A comprehensive breakdown of the crawling architecture, rate-limit handling, and corpus quality audit is presented in **Milestone 1 — Data Crawling**.
-
----
-
-## Team Members & Responsibilities
-
-This project is developed by our team at the **Faculty of Information Technology, University of Science, VNU-HCM**:
-
-[To be fill by USER later on]
-| Student ID | Full Name | Primary Responsibilities (Milestone 1) |
+| MSSV | Họ và tên | Nhiệm vụ chính |
 | :---: | :--- | :--- |
-| `xxyyyzzz` | **DAH** | Entry discovery, arXiv/Semantic Scholar crawler implementation, LaTeX source extraction |
-| `xxyyyzzz` | **HMT** | Corpus quality audit, statistical distribution analysis, Jupyter Book architecture & narrative |
-| `xxyyyzzz` | **LTP** | Data schema standardization, reference extraction validation, pipeline integration |
+| `19120012` | **Đào Anh Hào** | Kiểm thử, chạy thực nghiệm trên Google Colab |
+| `24120409` | **Lê Thanh Phong** | Xây dựng Jupyter Book, thuật toán Matching, kiểm thử & rà lỗi (QA) |
+| `24120459` | **Huỳnh Minh Thuận** | Xây dựng Crawler, phân tích cú pháp bài báo (Parsing), khử trùng lặp (Deduplication) |
 
----
+## Cấu trúc cuốn sách
 
-## Book Navigation
-```{tableofcontents}
-Introduction
-Milestone 1: Crawler
-Milestone 2: Parsing
-Milestone 3: Matching
-```
-
+| Chương | Nội dung chính |
+| :--- | :--- |
+| **Giới thiệu** | Tổng quan mục tiêu, bộ dữ liệu và phân công nhóm |
+| **Milestone 1 — Crawling** | Kiến trúc crawler đa luồng, thống kê kho nguồn 5.000 bài và benchmark Google Colab CPU-only |
+| **Milestone 2 — Parsing** | Phân tích cây phân cấp LaTeX, chuẩn hóa BibTeX và khử trùng lặp 2 mức |
+| **Milestone 3 — Matching** | Kỹ thuật đặc trưng, thang mô hình học máy cổ điển (`B1`–`M5`), đánh giá $\text{MRR}@5$ và xuất bản Hugging Face |

@@ -1,17 +1,26 @@
 version: 1
 project:
-  title: arXiv Corpus Engineering & Reference Matching
-  authors: 
-    - name: 'Đào Anh Hào'
-    - name: 'Huỳnh Minh Thuận'
-    - name: 'Lê Thanh Phong'
+  id: arxiv-corpus-project
+  title: "arXiv Corpus Engineering & Reference Matching"
+  authors:
+    - name:
+        literal: "Đào Anh Hào"
+    - name:
+        literal: "Lê Thanh Phong"
+    - name:
+        literal: "Huỳnh Minh Thuận"
   toc:
     - file: intro.md
-    - title: 'Milestone 1: Data Crawling'
+    - title: "Milestone 1 — Data Crawling"
       children:
-        - file: milestone1/01_methodology.md
-        - file: milestone1/02_corpus_analysis.ipynb
+        - file: milestone1/milestone1_crawling.md
+    - title: "Milestone 2 — Parsing & Structuring"
+      children:
+        - file: milestone2/milestone2_parsing.md
+    - title: "Milestone 3 — Matching"
+      children:
+        - file: milestone3/milestone3_matching.md
 site:
-  options:
-    folders: true
   template: book-theme
+  options:
+    repository: https://github.com/reallyezygame/arxiv-jupyter-book

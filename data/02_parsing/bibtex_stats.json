@@ -1,0 +1,57 @@
+{
+  "publications": 5000,
+  "versions": 8086,
+  "empty_versions": 633,
+  "publications_without_references": 427,
+  "entries_before": 379912,
+  "entries_after": 234280,
+  "within_version_duplicates": 3571,
+  "cross_version_duplicates": 142061,
+  "renamed_cite_keys": 5868,
+  "ambiguous_keys": 289,
+  "parse_errors": 0,
+  "input_problems": {
+    "multi_record_lines": 0,
+    "corrupt_fragments": 0
+  },
+  "reduction_pct": 38.33,
+  "column_coverage_pct": {
+    "title": 77.27,
+    "authors": 96.98,
+    "year": 98.83,
+    "doi": 28.0,
+    "journal": 78.39,
+    "url": 34.34
+  },
+  "entry_types": {
+    "article": 129088,
+    "misc": 52183,
+    "inproceedings": 42091,
+    "book": 8526,
+    "techreport": 881,
+    "incollection": 753,
+    "phdthesis": 529,
+    "mastersthesis": 78,
+    "manual": 70,
+    "unpublished": 41,
+    "inbook": 38,
+    "proceedings": 2
+  },
+  "bibliography_styles": {
+    "generic": 275474,
+    "bibinfo": 80779,
+    "bibtex": 9626,
+    "biblatex": 9529,
+    "structured": 4504
+  },
+  "performance": {
+    "wall_seconds": 212.923,
+    "seconds_per_publication": 0.0426,
+    "max_rss_mb": 36.4,
+    "output_bytes": {
+      "bibtex_entries.jsonl": 224923296,
+      "bibtex.jsonl": 75864867,
+      "bibtex_stats.json": 1222
+    }
+  }
+}

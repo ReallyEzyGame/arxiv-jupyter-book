@@ -218,3 +218,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Data
+# Ignore all raw and metadata crawl folders
+data/raw/
+data/metadata/
+data/inputs/
+
+# Keep the summary folder!
+!data/summary/
+!data/summary/*.parquet
+!data/summary/*.json
+
+
+# Jupyter book build
+_build

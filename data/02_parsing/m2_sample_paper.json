@@ -1,0 +1,1428 @@
+{
+  "arxiv_id": "2408.16068",
+  "summary": {
+    "arxiv_id": "2408.16068",
+    "total_versions": 2,
+    "parsed_versions": 2,
+    "version_coverage_pct": 100.0,
+    "hierarchy_nodes_total": 116,
+    "unique_elements": 114,
+    "dedup_reduction_pct": 1.72,
+    "max_tree_depth": 5,
+    "bibtex_entries": 27,
+    "ref_extraction_statuses": "complete"
+  },
+  "versions": [
+    {
+      "version": "1",
+      "status": "parsed",
+      "element_count": 12,
+      "ref_status": "complete"
+    },
+    {
+      "version": "2",
+      "status": "parsed",
+      "element_count": 106,
+      "ref_status": "complete"
+    }
+  ],
+  "elements_sample": [
+    {
+      "element_id": "2408.16068#root1",
+      "arxiv_id": "2408.16068",
+      "kind": "document",
+      "content": "Document v1"
+    },
+    {
+      "element_id": "2408.16068#p1",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "{cite} {amsmath,amssymb,amsfonts} {algorithmic} {graphicx} {booktabs} {hyperref} {textcomp} {xcolor} {subcaption} {xcolor} {{ B-.05em{ i-.025em b}-.08em T-.1667em.7ex{E}-.125emX}} {{ B-.05em{ i-.025em b}-.08em T-.1667em.7ex{E}-.125emX}} {}{"
+    },
+    {
+      "element_id": "2408.16068#s1",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "{cite} {amsmath,amssymb,amsfonts} {algorithmic} {graphicx} {booktabs} {hyperref} {textcomp} {xcolor} {subcaption} {xcolor} {{ B-.05em{ i-.025em b}-.08em T-.1667em.7ex{E}-.125emX}} {{ B-.05em{ i-.025em b}-.08em T-.1667em.7ex{E}-.125emX}} {}{"
+    },
+    {
+      "element_id": "2408.16068#p2",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "{} {}"
+    },
+    {
+      "element_id": "2408.16068#s2",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "{} {}"
+    },
+    {
+      "element_id": "2408.16068#p3",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "}"
+    },
+    {
+      "element_id": "2408.16068#s3",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "}"
+    },
+    {
+      "element_id": "2408.16068#p4",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "{empty} {}"
+    },
+    {
+      "element_id": "2408.16068#s4",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "{empty} {}"
+    },
+    {
+      "element_id": "2408.16068#p5",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "Copyright Statement\\"
+    },
+    {
+      "element_id": "2408.16068#s5",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Copyright Statement\\"
+    },
+    {
+      "element_id": "2408.16068#f1",
+      "arxiv_id": "2408.16068",
+      "kind": "formula",
+      "content": "\\begin{equation} 1cm] This paper has been accepted for publication in the IEEE ICBASE 2024 conference \\\\ © 2024 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works. \\end{center} \\vspace*{\\fill} \\end{titlepage} \\title{Identification of Prognostic Biomarkers for Stage III Non-Small Cell Lung Carcinoma in Female Nonsmokers Using Machine Learning} \\author{ \\IEEEauthorblockN{Huili Zheng\\textsuperscript{1}\\textsuperscript{*}} \\IEEEauthorblockA{ \\textit{Department of Biostatistics} \\\\ \\textit{Columbia University}\\\\ New York, NY 10032, USA \\\\ hz2710@caa.columbia.edu } \\and \\IEEEauthorblockN{Qimin Zhang\\textsuperscript{1}} \\IEEEauthorblockA{ \\textit{Department of Biostatistics} \\\\ \\textit{Columbia University}\\\\ New York, NY 10032, USA \\\\ qimin.zhang@columbia.edu } \\linebreakand \\IEEEauthorblockN{Yiru Gong\\textsuperscript{2}} \\IEEEauthorblockA{ \\textit{Department of Biostatistics} \\\\ \\textit{Columbia University}\\\\ New York, NY 10032, USA \\\\ yiru.g@columbia.edu } \\and \\IEEEauthorblockN{Zheyan Liu\\textsuperscript{2}} \\IEEEauthorblockA{ \\textit{Department of Biostatistics} \\\\ \\textit{Columbia University}\\\\ New York, NY 10032, USA \\\\ zl3119@caa.columbia.edu } \\and \\IEEEauthorblockN{Shaohan Chen\\textsuperscript{2}} \\IEEEauthorblockA{ \\textit{Department of Biostatistics} \\\\ \\textit{Columbia University}\\\\ New York, NY 10032, USA \\\\ shaohan.chen@caa.columbia.edu } } \\maketitle Lung cancer remains a leading cause of cancer-related deaths globally, with non-small cell lung cancer (NSCLC) being the most common subtype. This study aimed to identify key biomarkers associated with stage III NSCLC in non-smoking females using gene expression profiling from the GDS3837 dataset. Utilizing XGBoost, a machine learning algorithm, the analysis achieved a strong predictive performance with an AUC score of 0.835. The top biomarkers identified—CCAAT enhancer binding protein alpha (C/EBP$\\alpha$), lactate dehydrogenase A4 (LDHA), UNC-45 myosin chaperone B (UNC-45B), checkpoint kinase 1 (CHK1), and hypoxia-inducible factor 1 subunit alpha (HIF-1$\\alpha$)—have been validated in the literature as being significantly linked to lung cancer. These findings highlight the potential of these biomarkers for early diagnosis and personalized therapy, emphasizing the value of integrating machine learning with molecular profiling in cancer research. \\begin{IEEEkeywords} Lung cancer biomarkers, Non-small cell lung cancer (NSCLC), Bioinformatics, Machine learning \\end{IEEEkeywords} \\section{Introduction} Lung cancer remains one of the most prevalent and lethal forms of cancer worldwide, accounting for approximately 12\\% of all new cancer diagnoses and nearly 20\\% of all cancer deaths annually. It is primarily classified into two major types: non-small cell lung cancer (NSCLC), which represents about 82\\% of cases, and small cell lung cancer (SCLC), which is less common but more aggressive. Despite advancements in early detection and treatment, the prognosis for lung cancer patients remains poor, with a five-year survival rate of approximately 25\\%, underscoring the critical need for continued research and innovation in this field \\cite{Siegel2024CancerStatistics}. Smoking is widely recognized as the leading risk factor for lung cancer, responsible for approximately 80\\% to 90\\% of all lung cancer cases. The carcinogenic compounds in tobacco smoke contribute significantly to the development of both NSCLC and SCLC. However, an increasing number of lung cancer cases are being diagnosed in individuals who have never smoked, particularly among women. This trend suggests that other factors, like genetic predispositions, environmental exposures (e.g., radon and air pollution), and hormonal influences, may play a critical role in lung cancer development among non-smokers. To enhance survival rates in non-smoking lung cancer patients, it is crucial to conduct a thorough analysis of the molecular mechanisms underlying carcinogenesis in NSCLC. This approach will help identify more effective biomarkers for early diagnosis and uncover new targets for drug development. \\cite{Siegel2024CancerStatistics, Sun2023NonSmokingLungCancer}. Stage III non-small cell lung cancer (NSCLC) is a complex disease, where accurate prognostic evaluation is key to personalized treatment. Detecting prognostic biomarkers can guide therapeutic decisions, potentially benefiting patients eligible for immunotherapy or targeted therapies. Recent studies, including a review on stage III NSCLC management, highlight the potential of biomarker-driven approaches to refine patient selection, improve outcomes, and advance personalized treatment strategies in this challenging lung cancer subset \\cite{Kim2024StageIIINSCLC}. Given the poor prognosis of stage III NSCLC, reliable biomarkers could significantly enhance treatment effectiveness and survival rates \\cite{Malapelle2021EmergingBiomarkers}. Gene expression profiling measures the activity of thousands of genes simultaneously, offering insights into the molecular mechanisms of diseases like cancer. RNA is extracted from tissue samples, converted to cDNA, and analyzed using high-throughput technologies such as microarrays or next-generation sequencing (NGS). This data identifies differentially expressed genes, which can serve as biomarkers for diagnosis, prognosis, and therapeutic targeting \\cite{Wang2023GeneExpressionTechniques, Smith2022NGSApplications}. The rapid expansion of the bioinformatics field such as gene expression profiling has also led to a growing dependence on machine learning techniques\\cite{Weng2024bigdata} for diagnosing and predicting complicated diseases with their biomarkers. However, the biomedical data is often high-dimensional, with a large quantity of variables and limited observational data, as well as multicollinearity, which is challenging to analyze. To address this, researchers have developed various machine learning algorithms in bioinformatics, such as tree-based methods\\cite{shen2024harnessing} as well as neural networks, which have been proven powerful for identifying complex patterns for different domains, such as computer vision\\cite{zhang2024cunetunetarchitectureefficient, xin2024mmap}, natural language processing, and more comprehensive tasks\\cite{xin2024vmt, peng2024maxk, liu2024applicationofmultimodel}. \\section{Data} This study utilized the publicly available dataset GDS3837 \\cite{Lu2010SEMA5A} from the National Center for Biotechnology Information (NCBI) Gene Expression Omnibus (GEO) database, which provides comprehensive gene expression data for lung tissue specimens. The dataset includes expression profiles derived from both tumor and adjacent normal lung tissue, offering valuable insights into the molecular differences associated with lung cancer, particularly in non-smoking individuals. By leveraging this dataset, the study aimed to identify potential biomarkers and molecular signatures that could contribute to the understanding of lung cancer pathogenesis and aid in the development of targeted therapies. \\subsection{Data Collection} 60 pairs of tumor and adjacent normal lung tissue specimens were collected from non-smoking females at National Taiwan University Hospital and Taichung Veterans General Hospital, with written informed consent obtained from all participants. The lung tissues were promptly preserved in RNAlater buffer, quickly snap-frozen in liquid nitrogen, and stored at \\textminus 80°C for subsequent RNA extraction. Of these, 60 sample pairs passed quality control and were processed for gene expression profiling. Total RNA was isolated using TRIzol reagent and purified with the RNeasy mini kit. Double-strand cDNA and cRNA were synthesized from purified RNA and hybridized to GeneChip Human Genome U133 Plus 2.0 expression arrays (Affymetrix). After 16 hours of hybridization, the arrays were washed, scanned, and the resulting data were analyzed for mRNA expression levels using Partek software. The analysis included background correction, quantile normalization, and summarization through robust multiarray average analysis. \\cite{Lu2010SEMA5A, Lu2015SNPs}. \\subsection{Data Characteristic} The heatmap Fig.~\\ref{fig:GDS3837} represents gene expression data from the GDS3837 dataset. It displays expression levels of 54,675 genes across 120 samples. The hierarchical clustering reveals patterns of co-expression, but the dense clustering indicates significant multicollinearity in the data, which complicates the identification of independent biomarkers and requires advanced analytical methods to address. \\begin{figure}[hbt!] \\centering {gdsDraw.png} \\caption{GDS3837 Gene Expression Heatmap} \\end{figure} \\begin{table}[h!] \\centering \\caption{Clinical Characteristics of the Patients} \\begin{tabular}{@{}l@{\\hspace{0.3cm}}l@{\\hspace{0.5cm}}c@{\\hspace{0.5cm}}c@{}} \\hline \\textbf{Characteristics} & & \\textbf{Sample size, n (\\%)} & \\textbf{Age (mean $\\pm$ SD, y)} \\\\ \\hline \\textbf{Sex} & & & \\\\ & Female & 60 (100) & 61 $\\pm$ 10 \\\\ \\hline \\textbf{Tumor stage} & & & \\\\ & I + II & 47 (78) & 61 $\\pm$ 11 \\\\ & III & 13 (22) & 61 $\\pm$ 7 \\\\ \\hline \\end{tabular} \\end{table} \\subsection{Data Pre-Processing and Split} In this study, we split the dataset of 60 individuals into a training set and a test set, with 60\\% (n=36) used for training and 40\\% (n=24) for testing. This approach ensures that the model has sufficient data for learning while retaining enough for evaluating its performance on unseen individuals. For the target variable, we selected patients with stage III or later lung cancer as positive class and others as negative class. \\section{Methods} XGBoost\\cite{xgboost}, a tree-based machine learning method, was used in this study to identify biomarkers that contribute to stage III lung cancer. The following is the objective function: \\begin{equation} \\text{Objective}(T) = \\sum_{i=1}^{n} l(y_i, \\hat{y}i) + \\sum{f \\in T} \\Omega(f) \\end{equation} where $T$ represents the ensemble of decision tree models, $l(y, \\hat{y})$ is a convex loss function that is differentiable (the gap between the actual output $y$ and the predicted output $\\hat{y}$), $y_i$ is the true output for the $i$-th data point, $\\hat{y}_i$ is the corresponding predicted output, and $\\Omega(f)$ is the penalty term\\cite{jin2024learning} for each tree $f$ within the ensemble $T$. XGBoost optimizes\\cite{chen2021pareto} the target function additively, by iteratively building an ensemble of simple decision trees, or \"weak learners\", that work together to progressively reduce the objective function. During each iteration, a new tree model is added into the ensemble, further optimizing the objective function. This process can be mathematically represented as: \\begin{equation} F_p(x) = F_{p-1}(x) + f_p(x) \\end{equation} where $F_p(x)$ represent the prediction after $p$ trees have been added, $F_{p-1}(x)$ represent the prediction after $p-1$ trees have been added, and $f_p(x)$ denote the tree added in the $p$-th iteration. By showcasing the potential of and XGBoost, the research\\cite{zheng2024advancedpayment} of Yu et al. provides a strong foundation and direction for future studies focusing on building robust and efficient classification models for various applications. We have leveraged Chang's research findings\\cite{yu2024advanced}, significantly enhancing our model processing efficiency through the adoption of his data handling techniques. As a tree-based model, XGBoost also has a good explainability\\cite{tao2019thefact}, so we anticipate that it will capture complex patterns within the GDS3837 dataset to identify biomarkers associated with stage III lung cancer. To evaluate the model's performance, we used the Receiver Operating Characteristic (ROC) score, which measures the model's ability to distinguish between classes. \\section{Results} \\begin{figure}[hbt!] \\centering {roc_curve.png} \\caption{ROC Curve of the Model} \\end{figure} As illustrated in this Matplotlib-visualized\\cite{Weng2024fortifying} Fig. \\ref{fig:roc_curve}, XGBoost demonstrated outstanding performance in predicting stage III lung cancer using gene expression profiling data, achieving an impressive AUC score of 0.835. This high AUC score reflects the model's strong ability to distinguish between patients with and without stage III lung cancer, underscoring the effectiveness of XGBoost in capturing complex patterns within high-dimensional genomic data. The model's robustness and accuracy make it a powerful tool for identifying critical biomarkers associated with stage III lung cancer, offering significant potential for improving early detection and personalized treatment strategies. \\begin{figure}[hbt!] \\centering {feature_importance.png} \\caption{Feature Importance} \\end{figure} As displayed in the feature importance Fig. \\ref{fig:feature_importance}, the top 5 biomarkers selected by the XGBoost model in this study include critical genes and proteins associated with various cellular functions and responses. These biomarkers are: CCAAT enhancer binding protein alpha (C/EBP$\\alpha$), a key regulator of cellular differentiation and proliferation; lactate dehydrogenase A4 (LDHA), an enzyme involved in glycolysis and often linked to cancer metabolism; unc-45 myosin chaperone B (UNC-45B), which plays a role in muscle cell organization and function; checkpoint kinase 1 (CHK1), a vital component of the DNA damage response and cell cycle control; and hypoxia inducible factor 1 subunit alpha (HIF-1$\\alpha$), a transcription factor crucial for cellular adaptation to low oxygen conditions. The selection of these features by XGBoost underscores their potential importance as biomarkers in the context of lung cancer, particularly in non-smoking females, and highlights their relevance in pathways critical to cancer progression and response to treatment. \\section{Conclusion} In our study with GDS3837 gene expression dataset, XGBoost demonstrated strong predictive performance, with an AUC score of 0.835, effectively identifying the most significant biomarkers associated with the condition under study. This outcome underscores the model's capability in handling complex genomic data and selecting relevant features, which are crucial for advancing our understanding of the underlying biological mechanisms. \\section{Discussion} The biomarkers identified by the XGBoost model in our study, including CCAAT enhancer binding protein alpha (C/EBP$\\alpha$), lactate dehydrogenase A4 (LDHA), UNC-45 myosin chaperone B (UNC-45B), checkpoint kinase 1 (CHK1), and hypoxia-inducible factor 1 subunit alpha (HIF-1$\\alpha$), have been independently validated in the literature as being significantly associated with lung cancer. CCAAT/enhancer-binding protein alpha (C/EBP$\\alpha$) is a transcription factor that plays a crucial role in regulating cellular differentiation and proliferation. Research has demonstrated that C/EBP$\\alpha$ acts as a tumor suppressor in lung cancer, where its expression is often down-regulated. Studies using mouse models have shown that the deletion of C/EBP$\\alpha$ significantly increases lung tumor incidence, particularly when induced by carcinogens like urethane. The reintroduction of C/EBP$\\alpha$ expression in lung cancer cells has been associated with growth arrest and apoptosis, suggesting its potential as a therapeutic target in lung cancer treatment \\cite{Zhang2013CEBPa}. Lactate dehydrogenase A4 (LDHA) plays a crucial role in glycolysis, where cancer cells rely on glycolysis over oxidative phosphorylation even in the presence of oxygen. Elevated LDHA levels are associated with increased tumor growth and metastasis, contributing to the aggressive behavior of lung tumors by meeting the high metabolic demands of proliferating cancer cells. Similarly, UNC-45 myosin chaperone B (UNC-45B) and checkpoint kinase 1 (CHK1) are key proteins in lung cancer progression. Overexpression of UNC-45B enhances cellular motility and metastasis, while CHK1 supports cancer cell survival by repairing DNA damage. Targeting CHK1, particularly with DNA-damaging agents, and HIF-1$\\alpha$, a factor promoting tumor growth in hypoxic conditions, presents promising therapeutic avenues in lung cancer treatment \\cite{Fan2011LDHA, Guo2017UNC45B, Zhao2017CHK1, Semenza2012HIF1a}. \\end{equation}"
+    },
+    {
+      "element_id": "2408.16068#root2",
+      "arxiv_id": "2408.16068",
+      "kind": "document",
+      "content": "Document v2"
+    },
+    {
+      "element_id": "2408.16068#p6",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "} {Identification of Prognostic Biomarkers for Stage III Non-Small Cell Lung Carcinoma in Female Nonsmokers Using Machine Learning} { {Huili Zheng{1a,*}, Qimin Zhang{1b}, Yiru Gong{2a}, Zheyan Liu{2b}, and Shaohan Chen{2c}} { {1, 2}Department of Biostatistics, Columbia University, New York, NY 10032, USA } { hz2710@caa.columbia.edu{1a,*}, qimin.zhang@columbia.edu{1b},\\\\ yiru.g@columbia.edu{2a}, zl3119@caa.columbia.edu{2b}, shaohan.chen@caa.columbia.edu{2c} } } Lung cancer remains a leading cause of cancer-related deaths globally, with non-small cell lung cancer (NSCLC) being the most common subtype. This study aimed to identify key biomarkers associated with stage III NSCLC in non-smoking females using gene expression profiling from the GDS3837 dataset. Utilizing XGBoost, a machine learning algorithm, the analysis achieved a strong predictive performance with an AUC score of 0.835. The top biomarkers identified—CCAAT enhancer binding protein alpha (C/EBP$\\alpha$), lactate dehydrogenase A4 (LDHA), UNC-45 myosin chaperone B (UNC-45B), checkpoint kinase 1 (CHK1), and hypoxia-inducible factor 1 subunit alpha (HIF-1$\\alpha$)—have been validated in the literature as being significantly linked to lung cancer. These findings highlight the potential of these biomarkers for early diagnosis and personalized therapy, emphasizing the value of integrating machine learning with molecular profiling in cancer research."
+    },
+    {
+      "element_id": "2408.16068#s6",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "} {Identification of Prognostic Biomarkers for Stage III Non-Small Cell Lung Carcinoma in Female Nonsmokers Using Machine Learning} { {Huili Zheng{1a,*}, Qimin Zhang{1b}, Yiru Gong{2a}, Zheyan Liu{2b}, and Shaohan Chen{2c}} { {1, 2}Department of Biostatistics, Columbia University, New York, NY 10032, USA } { hz2710@caa.columbia.edu{1a,*}, qimin.zhang@columbia.edu{1b},\\\\ yiru.g@columbia.edu{2a}, zl3119@caa.columbia.edu{2b}, shaohan.chen@caa.columbia.edu{2c} } } Lung cancer remains a leading cause of cancer-related deaths globally, with non-small cell lung cancer (NSCLC) being the most common subtype."
+    },
+    {
+      "element_id": "2408.16068#s7",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "This study aimed to identify key biomarkers associated with stage III NSCLC in non-smoking females using gene expression profiling from the GDS3837 dataset."
+    },
+    {
+      "element_id": "2408.16068#s8",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Utilizing XGBoost, a machine learning algorithm, the analysis achieved a strong predictive performance with an AUC score of 0.835."
+    },
+    {
+      "element_id": "2408.16068#s9",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "The top biomarkers identified—CCAAT enhancer binding protein alpha (C/EBP$\\alpha$), lactate dehydrogenase A4 (LDHA), UNC-45 myosin chaperone B (UNC-45B), checkpoint kinase 1 (CHK1), and hypoxia-inducible factor 1 subunit alpha (HIF-1$\\alpha$)—have been validated in the literature as being significantly linked to lung cancer."
+    },
+    {
+      "element_id": "2408.16068#s10",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "These findings highlight the potential of these biomarkers for early diagnosis and personalized therapy, emphasizing the value of integrating machine learning with molecular profiling in cancer research."
+    },
+    {
+      "element_id": "2408.16068#p7",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "Lung cancer biomarkers, Non-small cell lung cancer (NSCLC), Bioinformatics, Machine learning"
+    },
+    {
+      "element_id": "2408.16068#s11",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Lung cancer biomarkers, Non-small cell lung cancer (NSCLC), Bioinformatics, Machine learning"
+    },
+    {
+      "element_id": "2408.16068#h1",
+      "arxiv_id": "2408.16068",
+      "kind": "heading",
+      "content": "Introduction"
+    },
+    {
+      "element_id": "2408.16068#p8",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "Lung cancer is a significant health challenge globally, being among the most common and deadly cancers. It accounts for approximately 12% of all new cancer diagnoses and nearly 20% of all cancer deaths annually. It is primarily classified into two major types: non-small cell lung cancer (NSCLC), which represents about 82% of cases, and small cell lung cancer (SCLC), which is less common but more aggressive. Despite advancements in early detection and treatment, the prognosis for lung cancer patients remains poor, with a five-year survival rate of approximately 25%, underscoring the critical need for continued research and innovation in this field \\cite{Siegel2024CancerStatistics}. Smoking is widely recognized as the leading risk factor for lung cancer, responsible for approximately 80% to 90% of all lung cancer cases. The carcinogenic compounds in tobacco smoke contribute significantly to the development of both NSCLC and SCLC. However, an increasing number of lung cancer cases are being diagnosed in individuals who have never smoked, particularly among women. This trend suggests that other factors, like genetic predispositions, environmental exposures (e.g., radon and air pollution), and hormonal influences, may play a critical role in lung cancer development among non-smokers. To enhance survival rates in non-smoking lung cancer patients, it is crucial to conduct a thorough analysis of the molecular mechanisms underlying carcinogenesis in NSCLC. This approach will help identify more effective biomarkers for early diagnosis and uncover new targets for drug development. \\cite{Siegel2024CancerStatistics, Sun2023NonSmokingLungCancer}. Stage III non-small cell lung cancer is a complex disease, where accurate prognostic evaluation is key to personalized treatment. Detecting prognostic biomarkers can guide therapeutic decisions, potentially benefiting patients eligible for immunotherapy or targeted therapies. Recent studies, including a review on stage III NSCLC management, highlight the potential of biomarker-driven approaches to refine patient selection, improve outcomes, and advance personalized treatment strategies in this challenging lung cancer subset \\cite{Kim2024StageIIINSCLC}. Given the poor prognosis of stage III NSCLC, reliable biomarkers could significantly enhance treatment effectiveness and survival rates \\cite{Malapelle2021EmergingBiomarkers}. Gene expression profiling measures the activity of thousands of genes simultaneously, offering insights into the molecular mechanisms of diseases like cancer. RNA is extracted from tissue samples, converted to cDNA, and analyzed using high-throughput technologies such as microarrays or next-generation sequencing (NGS). This data identifies differentially expressed genes, which can serve as biomarkers for diagnosis, prognosis, and therapeutic targeting \\cite{Wang2023GeneExpressionTechniques, Smith2022NGSApplications}. The rapid expansion of the bioinformatics field such as gene expression profiling has also led to a growing dependence on machine learning techniques\\cite{Weng2024bigdata} for diagnosing and predicting complicated diseases with their biomarkers. However, the biomedical data is often high-dimensional, with numerous variables and limited data points, along with the issue of multicollinearity, which often complicates analysis. To tackle these challenges, researchers have created a range of machine learning algorithms specifically for bioinformatics, such as tree-based methods\\cite{shen2024harnessing} as well as neural networks, which have been proven powerful for identifying complex patterns for different domains, such as computer vision\\cite{zhang2024cunetunetarchitectureefficient, xin2024mmap}, natural language processing, and more comprehensive tasks\\cite{xin2024vmt, peng2024lingcn, liu2024applicationofmultimodel}."
+    },
+    {
+      "element_id": "2408.16068#s12",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Lung cancer is a significant health challenge globally, being among the most common and deadly cancers."
+    },
+    {
+      "element_id": "2408.16068#s13",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "It accounts for approximately 12% of all new cancer diagnoses and nearly 20% of all cancer deaths annually."
+    },
+    {
+      "element_id": "2408.16068#s14",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "It is primarily classified into two major types: non-small cell lung cancer (NSCLC), which represents about 82% of cases, and small cell lung cancer (SCLC), which is less common but more aggressive."
+    },
+    {
+      "element_id": "2408.16068#s15",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Despite advancements in early detection and treatment, the prognosis for lung cancer patients remains poor, with a five-year survival rate of approximately 25%, underscoring the critical need for continued research and innovation in this field \\cite{Siegel2024CancerStatistics}."
+    },
+    {
+      "element_id": "2408.16068#s16",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Smoking is widely recognized as the leading risk factor for lung cancer, responsible for approximately 80% to 90% of all lung cancer cases."
+    },
+    {
+      "element_id": "2408.16068#s17",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "The carcinogenic compounds in tobacco smoke contribute significantly to the development of both NSCLC and SCLC."
+    },
+    {
+      "element_id": "2408.16068#s18",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "However, an increasing number of lung cancer cases are being diagnosed in individuals who have never smoked, particularly among women."
+    },
+    {
+      "element_id": "2408.16068#s19",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "This trend suggests that other factors, like genetic predispositions, environmental exposures (e.g., radon and air pollution), and hormonal influences, may play a critical role in lung cancer development among non-smokers."
+    },
+    {
+      "element_id": "2408.16068#s20",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "To enhance survival rates in non-smoking lung cancer patients, it is crucial to conduct a thorough analysis of the molecular mechanisms underlying carcinogenesis in NSCLC."
+    },
+    {
+      "element_id": "2408.16068#s21",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "This approach will help identify more effective biomarkers for early diagnosis and uncover new targets for drug development."
+    },
+    {
+      "element_id": "2408.16068#s22",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "\\cite{Siegel2024CancerStatistics, Sun2023NonSmokingLungCancer}."
+    },
+    {
+      "element_id": "2408.16068#s23",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Stage III non-small cell lung cancer is a complex disease, where accurate prognostic evaluation is key to personalized treatment."
+    },
+    {
+      "element_id": "2408.16068#s24",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Detecting prognostic biomarkers can guide therapeutic decisions, potentially benefiting patients eligible for immunotherapy or targeted therapies."
+    },
+    {
+      "element_id": "2408.16068#s25",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Recent studies, including a review on stage III NSCLC management, highlight the potential of biomarker-driven approaches to refine patient selection, improve outcomes, and advance personalized treatment strategies in this challenging lung cancer subset \\cite{Kim2024StageIIINSCLC}."
+    },
+    {
+      "element_id": "2408.16068#s26",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Given the poor prognosis of stage III NSCLC, reliable biomarkers could significantly enhance treatment effectiveness and survival rates \\cite{Malapelle2021EmergingBiomarkers}."
+    },
+    {
+      "element_id": "2408.16068#s27",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Gene expression profiling measures the activity of thousands of genes simultaneously, offering insights into the molecular mechanisms of diseases like cancer."
+    },
+    {
+      "element_id": "2408.16068#s28",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "RNA is extracted from tissue samples, converted to cDNA, and analyzed using high-throughput technologies such as microarrays or next-generation sequencing (NGS)."
+    },
+    {
+      "element_id": "2408.16068#s29",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "This data identifies differentially expressed genes, which can serve as biomarkers for diagnosis, prognosis, and therapeutic targeting \\cite{Wang2023GeneExpressionTechniques, Smith2022NGSApplications}."
+    },
+    {
+      "element_id": "2408.16068#s30",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "The rapid expansion of the bioinformatics field such as gene expression profiling has also led to a growing dependence on machine learning techniques\\cite{Weng2024bigdata} for diagnosing and predicting complicated diseases with their biomarkers."
+    },
+    {
+      "element_id": "2408.16068#s31",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "However, the biomedical data is often high-dimensional, with numerous variables and limited data points, along with the issue of multicollinearity, which often complicates analysis."
+    },
+    {
+      "element_id": "2408.16068#s32",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "To tackle these challenges, researchers have created a range of machine learning algorithms specifically for bioinformatics, such as tree-based methods\\cite{shen2024harnessing} as well as neural networks, which have been proven powerful for identifying complex patterns for different domains, such as computer vision\\cite{zhang2024cunetunetarchitectureefficient, xin2024mmap}, natural language processing, and more comprehensive tasks\\cite{xin2024vmt, peng2024lingcn, liu2024applicationofmultimodel}."
+    },
+    {
+      "element_id": "2408.16068#h2",
+      "arxiv_id": "2408.16068",
+      "kind": "heading",
+      "content": "Data"
+    },
+    {
+      "element_id": "2408.16068#p9",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "This study utilized the publicly available dataset GDS3837 \\cite{Lu2010SEMA5A} from the National Center for Biotechnology Information (NCBI) Gene Expression Omnibus (GEO) database, which provides comprehensive gene expression data for lung tissue specimens. The dataset includes expression profiles derived from both tumor and adjacent normal lung tissue, offering valuable insights into the molecular differences associated with lung cancer, particularly in non-smoking individuals. By leveraging this dataset, the study aimed to identify potential biomarkers and molecular signatures that could contribute to the understanding of lung cancer pathogenesis and aid in the development of targeted therapies."
+    },
+    {
+      "element_id": "2408.16068#s33",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "This study utilized the publicly available dataset GDS3837 \\cite{Lu2010SEMA5A} from the National Center for Biotechnology Information (NCBI) Gene Expression Omnibus (GEO) database, which provides comprehensive gene expression data for lung tissue specimens."
+    },
+    {
+      "element_id": "2408.16068#s34",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "The dataset includes expression profiles derived from both tumor and adjacent normal lung tissue, offering valuable insights into the molecular differences associated with lung cancer, particularly in non-smoking individuals."
+    },
+    {
+      "element_id": "2408.16068#s35",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "By leveraging this dataset, the study aimed to identify potential biomarkers and molecular signatures that could contribute to the understanding of lung cancer pathogenesis and aid in the development of targeted therapies."
+    },
+    {
+      "element_id": "2408.16068#h3",
+      "arxiv_id": "2408.16068",
+      "kind": "heading",
+      "content": "Data Collection"
+    },
+    {
+      "element_id": "2408.16068#p10",
+      "arxiv_id": "2408.16068",
+      "kind": "paragraph",
+      "content": "60 pairs of tumor and adjacent normal lung tissue specimens were collected from non-smoking females at National Taiwan University Hospital and Taichung Veterans General Hospital, with written informed consent obtained from all participants. The lung tissues were promptly preserved in RNAlater buffer, quickly snap-frozen in liquid nitrogen, and stored at 80°C for subsequent RNA extraction. Of these, 60 sample pairs passed quality control and were processed for gene expression profiling. Total RNA was isolated using TRIzol reagent and purified with the RNeasy mini kit. Double-strand cDNA and cRNA were synthesized from purified RNA and hybridized to GeneChip Human Genome U133 Plus 2.0 expression arrays (Affymetrix). After 16 hours of hybridization, the arrays were washed, scanned, and the resulting data were analyzed for mRNA expression levels using Partek software. The analysis included background correction, quantile normalization, and summarization through robust multiarray average analysis. \\cite{Lu2010SEMA5A, Lu2015SNPs}."
+    },
+    {
+      "element_id": "2408.16068#s36",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "60 pairs of tumor and adjacent normal lung tissue specimens were collected from non-smoking females at National Taiwan University Hospital and Taichung Veterans General Hospital, with written informed consent obtained from all participants."
+    },
+    {
+      "element_id": "2408.16068#s37",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "The lung tissues were promptly preserved in RNAlater buffer, quickly snap-frozen in liquid nitrogen, and stored at 80°C for subsequent RNA extraction."
+    },
+    {
+      "element_id": "2408.16068#s38",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Of these, 60 sample pairs passed quality control and were processed for gene expression profiling."
+    },
+    {
+      "element_id": "2408.16068#s39",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Total RNA was isolated using TRIzol reagent and purified with the RNeasy mini kit."
+    },
+    {
+      "element_id": "2408.16068#s40",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "Double-strand cDNA and cRNA were synthesized from purified RNA and hybridized to GeneChip Human Genome U133 Plus 2.0 expression arrays (Affymetrix)."
+    },
+    {
+      "element_id": "2408.16068#s41",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "After 16 hours of hybridization, the arrays were washed, scanned, and the resulting data were analyzed for mRNA expression levels using Partek software."
+    },
+    {
+      "element_id": "2408.16068#s42",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "The analysis included background correction, quantile normalization, and summarization through robust multiarray average analysis."
+    },
+    {
+      "element_id": "2408.16068#s43",
+      "arxiv_id": "2408.16068",
+      "kind": "sentence",
+      "content": "\\cite{Lu2010SEMA5A, Lu2015SNPs}."
+    },
+    {
+      "element_id": "2408.16068#h4",
+      "arxiv_id": "2408.16068",
+      "kind": "heading",
+      "content": "Data Characteristic"
+    }
+  ],
+  "hierarchy_sample": [
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#p1",
+      "parent_id": "2408.16068#root1"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#s1",
+      "parent_id": "2408.16068#p1"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#p2",
+      "parent_id": "2408.16068#root1"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#s2",
+      "parent_id": "2408.16068#p2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#p3",
+      "parent_id": "2408.16068#root1"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#s3",
+      "parent_id": "2408.16068#p3"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#p4",
+      "parent_id": "2408.16068#root1"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#s4",
+      "parent_id": "2408.16068#p4"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#p5",
+      "parent_id": "2408.16068#root1"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#s5",
+      "parent_id": "2408.16068#p5"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 1,
+      "element_id": "2408.16068#f1",
+      "parent_id": "2408.16068#root1"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p1",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s1",
+      "parent_id": "2408.16068#p1"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p2",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s2",
+      "parent_id": "2408.16068#p2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p6",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s6",
+      "parent_id": "2408.16068#p6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s7",
+      "parent_id": "2408.16068#p6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s8",
+      "parent_id": "2408.16068#p6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s9",
+      "parent_id": "2408.16068#p6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s10",
+      "parent_id": "2408.16068#p6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p7",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s11",
+      "parent_id": "2408.16068#p7"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#h1",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p8",
+      "parent_id": "2408.16068#h1"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s12",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s13",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s14",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s15",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s16",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s17",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s18",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s19",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s20",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s21",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s22",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s23",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s24",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s25",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s26",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s27",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s28",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s29",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s30",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s31",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s32",
+      "parent_id": "2408.16068#p8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#h2",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p9",
+      "parent_id": "2408.16068#h2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s33",
+      "parent_id": "2408.16068#p9"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s34",
+      "parent_id": "2408.16068#p9"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s35",
+      "parent_id": "2408.16068#p9"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#h3",
+      "parent_id": "2408.16068#h2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p10",
+      "parent_id": "2408.16068#h3"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s36",
+      "parent_id": "2408.16068#p10"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s37",
+      "parent_id": "2408.16068#p10"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s38",
+      "parent_id": "2408.16068#p10"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s39",
+      "parent_id": "2408.16068#p10"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s40",
+      "parent_id": "2408.16068#p10"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s41",
+      "parent_id": "2408.16068#p10"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s42",
+      "parent_id": "2408.16068#p10"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s43",
+      "parent_id": "2408.16068#p10"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#h4",
+      "parent_id": "2408.16068#h2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p11",
+      "parent_id": "2408.16068#h4"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s44",
+      "parent_id": "2408.16068#p11"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s45",
+      "parent_id": "2408.16068#p11"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s46",
+      "parent_id": "2408.16068#p11"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#g1",
+      "parent_id": "2408.16068#h4"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#g2",
+      "parent_id": "2408.16068#h4"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#h5",
+      "parent_id": "2408.16068#h2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p12",
+      "parent_id": "2408.16068#h5"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s47",
+      "parent_id": "2408.16068#p12"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s48",
+      "parent_id": "2408.16068#p12"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s49",
+      "parent_id": "2408.16068#p12"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#h6",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p13",
+      "parent_id": "2408.16068#h6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s50",
+      "parent_id": "2408.16068#p13"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s51",
+      "parent_id": "2408.16068#p13"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#f2",
+      "parent_id": "2408.16068#h6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p14",
+      "parent_id": "2408.16068#h6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s52",
+      "parent_id": "2408.16068#p14"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s53",
+      "parent_id": "2408.16068#p14"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s54",
+      "parent_id": "2408.16068#p14"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#f3",
+      "parent_id": "2408.16068#h6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p15",
+      "parent_id": "2408.16068#h6"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s55",
+      "parent_id": "2408.16068#p15"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s56",
+      "parent_id": "2408.16068#p15"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s57",
+      "parent_id": "2408.16068#p15"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s58",
+      "parent_id": "2408.16068#p15"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s59",
+      "parent_id": "2408.16068#p15"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#h7",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#g3",
+      "parent_id": "2408.16068#h7"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p16",
+      "parent_id": "2408.16068#h7"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s60",
+      "parent_id": "2408.16068#p16"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s61",
+      "parent_id": "2408.16068#p16"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s62",
+      "parent_id": "2408.16068#p16"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#g4",
+      "parent_id": "2408.16068#h7"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p17",
+      "parent_id": "2408.16068#h7"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s63",
+      "parent_id": "2408.16068#p17"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s64",
+      "parent_id": "2408.16068#p17"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s65",
+      "parent_id": "2408.16068#p17"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#h8",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p18",
+      "parent_id": "2408.16068#h8"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s66",
+      "parent_id": "2408.16068#p18"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s67",
+      "parent_id": "2408.16068#p18"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#h9",
+      "parent_id": "2408.16068#root2"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#p19",
+      "parent_id": "2408.16068#h9"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s68",
+      "parent_id": "2408.16068#p19"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s69",
+      "parent_id": "2408.16068#p19"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s70",
+      "parent_id": "2408.16068#p19"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s71",
+      "parent_id": "2408.16068#p19"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s72",
+      "parent_id": "2408.16068#p19"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s73",
+      "parent_id": "2408.16068#p19"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s74",
+      "parent_id": "2408.16068#p19"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s75",
+      "parent_id": "2408.16068#p19"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s76",
+      "parent_id": "2408.16068#p19"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "version": 2,
+      "element_id": "2408.16068#s77",
+      "parent_id": "2408.16068#p19"
+    }
+  ],
+  "bibtex_sample": [
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "Siegel2024CancerStatistics",
+      "entry_type": "article",
+      "title": "Cancer statistics, 2024",
+      "authors": [
+        "R. L. Siegel",
+        "A. N. Giaquinto",
+        "A. Jemal"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": "CA: A Cancer Journal for Clinicians",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "Sun2023NonSmokingLungCancer",
+      "entry_type": "article",
+      "title": "Rising incidence of lung cancer among never-smoking women: A global perspective",
+      "authors": [
+        "S. Sun",
+        "Z. Liu",
+        "J. Wang"
+      ],
+      "year": 2023,
+      "doi": null,
+      "journal": "The Lancet Respiratory Medicine",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "Kim2024StageIIINSCLC",
+      "entry_type": "article",
+      "title": "Management of stage III non-small-cell lung cancer: rays of hope",
+      "authors": [
+        "F. Kim",
+        "M. Borgeaud",
+        "A. Addeo",
+        "A. Friedlaender"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": "Exploration of Targeted Anti-tumor Therapy",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "Malapelle2021EmergingBiomarkers",
+      "entry_type": "article",
+      "title": "Editorial: Emerging Biomarkers for NSCLC: Recent Advances in Diagnosis and Therapy",
+      "authors": [
+        "U. Malapelle",
+        "E. G. Leprieur",
+        "P. T. Kamga",
+        "M. T. Chiasseu",
+        "C. Rolfo"
+      ],
+      "year": 2021,
+      "doi": null,
+      "journal": "Frontiers in Oncology",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "Wang2023GeneExpressionTechniques",
+      "entry_type": "article",
+      "title": "Advances in gene expression profiling techniques: Implications for cancer research",
+      "authors": [
+        "L. Wang",
+        "X. Zhang",
+        "H. Chen"
+      ],
+      "year": 2023,
+      "doi": null,
+      "journal": "Journal of Molecular Diagnostics",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "Smith2022NGSApplications",
+      "entry_type": "article",
+      "title": "Applications of next-generation sequencing in gene expression profiling: Current trends and future perspectives",
+      "authors": [
+        "E. Smith",
+        "D. Brown",
+        "H. Lee"
+      ],
+      "year": 2022,
+      "doi": null,
+      "journal": "Frontiers in Genetics",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "Weng2024bigdata",
+      "entry_type": "article",
+      "title": "Big data and machine learning in defence",
+      "authors": [
+        "Y. Weng",
+        "J. Wu"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": "International Journal of Computer Science and Information Technology",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "shen2024harnessing",
+      "entry_type": "inproceedings",
+      "title": "Harnessing XGBoost for robust biomarker selection of obsessive-compulsive disorder (OCD) from adolescent brain cognitive development (ABCD) data",
+      "authors": [
+        "X. Shen",
+        "Q. Zhang",
+        "H. Zheng",
+        "W. Qi"
+      ],
+      "year": 2024,
+      "doi": "10.1117/12.3044221",
+      "journal": "ResearchGate",
+      "url": "https://doi.org/10.1117/12.3044221"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "zhang2024cunetunetarchitectureefficient",
+      "entry_type": "misc",
+      "title": "CU-Net: a U-Net architecture for efficient brain-tumor segmentation on BraTS 2019 dataset",
+      "authors": [
+        "Q. Zhang",
+        "W. Qi",
+        "H. Zheng",
+        "X. Shen"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": null,
+      "url": "https://arxiv.org/abs/2406.13113"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "xin2024mmap",
+      "entry_type": "inproceedings",
+      "title": "MmAP: Multi-modal Alignment Prompt for Cross-domain Multi-task Learning",
+      "authors": [
+        "Y. Xin",
+        "J. Du",
+        "Q. Wang",
+        "K. Yan",
+        "S. Ding"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "peng2024maxk",
+      "entry_type": "inproceedings",
+      "title": "Maxk-gnn: Extremely fast gpu kernel design for accelerating graph neural networks training",
+      "authors": [
+        "H. Peng",
+        "X. Xie",
+        "K. Shivdikar",
+        "M. A. Hasan",
+        "J. Zhao",
+        "S. Huang",
+        "O. Khan",
+        "D. Kaeli",
+        "C. Ding"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": "Proceedings of the 29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "liu2024applicationofmultimodel",
+      "entry_type": "misc",
+      "title": "Application of Multimodal Fusion Deep Learning Model in Disease Recognition",
+      "authors": [
+        "X. Liu",
+        "H. Qiu",
+        "M. Li",
+        "Z. Yu",
+        "Y. Yang",
+        "Y. Yan"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2406.18546"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "Lu2010SEMA5A",
+      "entry_type": "article",
+      "title": "Identification of a novel biomarker, SEMA5A, for non-small cell lung carcinoma in nonsmoking women",
+      "authors": [
+        "T.-P. Lu",
+        "M.-H. Tsai",
+        "J.-Y. Lee",
+        "C.-P. Hsu",
+        "P.-C. Chen",
+        "C.-W. Lin",
+        "J.-Y. Shih",
+        "P.-C. Yang",
+        "C.-C. Hsiao",
+        "L.-C. Lai",
+        "E. Y. Chuang"
+      ],
+      "year": 2010,
+      "doi": null,
+      "journal": "Cancer Epidemiology, Biomarkers & Prevention: A Publication of the American Association for Cancer Research, Cosponsored by the American Society of Preventive Oncology",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "Lu2015SNPs",
+      "entry_type": "article",
+      "title": "Identification of regulatory SNPs associated with genetic modifications in lung adenocarcinoma",
+      "authors": [
+        "T.-P. Lu",
+        "C.-C. Hsiao",
+        "L.-C. Lai",
+        "M.-H. Tsai",
+        "C.-P. Hsu",
+        "J.-Y. Lee",
+        "E. Y. Chuang"
+      ],
+      "year": 2015,
+      "doi": null,
+      "journal": "BMC Research Notes",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "xgboost",
+      "entry_type": "inproceedings",
+      "title": "XGBoost: A Scalable Tree Boosting System",
+      "authors": [
+        "T. Chen",
+        "C. Guestrin"
+      ],
+      "year": 2016,
+      "doi": "10.1145/2939672.2939785",
+      "journal": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "url": "https://doi.org/10.1145/2939672.2939785"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "jin2024learning",
+      "entry_type": "misc",
+      "title": "Learning from teaching regularization: Generalizable correlations should be easy to imitate",
+      "authors": [
+        "C. Jin",
+        "T. Che",
+        "H. Peng",
+        "Y. Li",
+        "M. Pavone"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2402.02769"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "chen2021pareto",
+      "entry_type": "inproceedings",
+      "title": "Pareto Self-Supervised Training for Few-Shot Learning",
+      "authors": [
+        "Z. Chen",
+        "J. Ge",
+        "H. Zhan",
+        "S. Huang",
+        "D. Wang"
+      ],
+      "year": 2021,
+      "doi": null,
+      "journal": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "zheng2024advancedpayment",
+      "entry_type": "misc",
+      "title": "Advanced Payment Security System:XGBoost, CatBoost and SMOTE Integrated",
+      "authors": [
+        "Q. Zheng",
+        "C. Yu",
+        "J. Cao",
+        "Y. Xu",
+        "Q. Xing",
+        "Y. Jin"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": null,
+      "url": null
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "yu2024advanced",
+      "entry_type": "misc",
+      "title": "Advanced User Credit Risk Prediction Model using LightGBM, XGBoost and Tabnet with SMOTEENN",
+      "authors": [
+        "C. Yu",
+        "Y. Jin",
+        "Q. Xing",
+        "Y. Zhang",
+        "S. Guo",
+        "S. Meng"
+      ],
+      "year": 2024,
+      "doi": null,
+      "journal": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2408.03497"
+    },
+    {
+      "arxiv_id": "2408.16068",
+      "citation_key": "tao2019thefact",
+      "entry_type": "inproceedings",
+      "title": "The FacT: Taming Latent Factor Models for Explainability with Factorization Trees",
+      "authors": [
+        "Y. Tao",
+        "Y. Jia",
+        "N. Wang",
+        "H. Wang"
+      ],
+      "year": 2019,
+      "doi": "10.1145/3331184.3331244",
+      "journal": "Proceedings of the 42nd International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "url": "https://doi.org/10.1145/3331184.3331244"
+    }
+  ]
+}

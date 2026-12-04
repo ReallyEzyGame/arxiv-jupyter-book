@@ -1,0 +1,92 @@
+{
+  "corpus_summary": {
+    "total_publications": 5000,
+    "publications_parsed_successfully": 4609,
+    "publication_success_rate_pct": 92.18,
+    "total_expected_versions": 8086,
+    "total_parsed_versions": 7512,
+    "version_success_rate_pct": 92.9,
+    "version_status_counts": {
+      "parsed": 7512,
+      "empty": 574
+    },
+    "reference_extraction_status_counts": {
+      "complete": 7522,
+      "source_unavailable": 564
+    },
+    "total_reference_files_scanned": 69685,
+    "total_reference_extraction_errors": 0,
+    "coverage_denominator_source": "data/metadata/papers.jsonl"
+  },
+  "version_coverage": {
+    "mean_coverage_pct": 91.76,
+    "median_coverage_pct": 100.0,
+    "publications_full_coverage_100pct": 4566,
+    "publications_partial_coverage": 43,
+    "publications_zero_coverage": 391,
+    "publications_by_version_count": {
+      "1": 2915,
+      "2": 1431,
+      "3": 431,
+      "4": 139,
+      "5": 55,
+      "6": 22,
+      "7": 5,
+      "8": 1,
+      "10": 1
+    }
+  },
+  "elements_deduplication": {
+    "elements_before_dedup_hierarchy_nodes": 3781237,
+    "elements_before_dedup_reported_version_sum": 3845844,
+    "elements_after_dedup_unique": 2566636,
+    "duplicates_removed": 1214601,
+    "dedup_reduction_pct": 32.12,
+    "avg_hierarchy_nodes_per_parsed_version": 503.36,
+    "avg_unique_elements_per_parsed_paper": 556.87,
+    "elements_by_kind": {
+      "sentence": 1669197,
+      "paragraph": 479394,
+      "formula": 197056,
+      "heading": 90492,
+      "list_item": 54074,
+      "figure": 51433,
+      "list": 17478,
+      "document": 7512
+    },
+    "content_char_length": {
+      "mean": 265.13,
+      "median": 140.0,
+      "p95": 802.0,
+      "max": 1493458
+    }
+  },
+  "hierarchy_tree": {
+    "versions_measured": 7510,
+    "mean_depth": 6.22,
+    "median_depth": 6.0,
+    "p95_depth": 9.0,
+    "max_depth": 14
+  },
+  "storage": {
+    "files_bytes": {
+      "elements.jsonl": 937345085,
+      "hierarchy.jsonl": 395442721,
+      "parsed_versions.jsonl": 331542309,
+      "bibtex.jsonl": 75864867,
+      "bibtex_stats.json": 1254
+    },
+    "total_bytes": 1740196236,
+    "total_mb": 1659.58
+  },
+  "bibtex_summary": {
+    "entries_before": 379912,
+    "entries_after": 234280,
+    "reduction_pct": 38.33,
+    "within_version_duplicates": 3571,
+    "cross_version_duplicates": 142061,
+    "renamed_cite_keys": 5868,
+    "ambiguous_keys": 289,
+    "parse_errors": 0
+  }
+}

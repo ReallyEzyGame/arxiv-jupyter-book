@@ -1,0 +1,505 @@
+{
+  "split_counts": {
+    "train_pubs": 609,
+    "valid_pubs": 6,
+    "test_pubs": 6,
+    "n_pair_features": 36,
+    "n_has_match_features": 46
+  },
+  "valid_ladder": {
+    "B1_lexical": {
+      "n_entries": 240,
+      "n_matchable": 91,
+      "n_no_match": 149,
+      "oracle_ceiling": 0.3792,
+      "mrr5_all": 0.3792,
+      "mrr5_matchable": 1.0,
+      "hit1_matchable": 1.0,
+      "hit5_matchable": 1.0
+    },
+    "M3_logreg": {
+      "n_entries": 240,
+      "n_matchable": 91,
+      "n_no_match": 149,
+      "oracle_ceiling": 0.3792,
+      "mrr5_all": 0.3792,
+      "mrr5_matchable": 1.0,
+      "hit1_matchable": 1.0,
+      "hit5_matchable": 1.0
+    },
+    "M4_lgbm_rank": {
+      "n_entries": 240,
+      "n_matchable": 91,
+      "n_no_match": 149,
+      "oracle_ceiling": 0.3792,
+      "mrr5_all": 0.3792,
+      "mrr5_matchable": 1.0,
+      "hit1_matchable": 1.0,
+      "hit5_matchable": 1.0,
+      "gated_precision_at_1": 1.0,
+      "gated_recall_at_1": 1.0,
+      "gated_f1_at_1": 1.0,
+      "null_detection_acc": 1.0,
+      "overall_decision_acc": 1.0
+    },
+    "M5_collective": {
+      "n_entries": 240,
+      "n_matchable": 91,
+      "n_no_match": 149,
+      "oracle_ceiling": 0.3792,
+      "mrr5_all": 0.3792,
+      "mrr5_matchable": 1.0,
+      "hit1_matchable": 1.0,
+      "hit5_matchable": 1.0,
+      "gated_precision_at_1": 1.0,
+      "gated_recall_at_1": 0.989,
+      "gated_f1_at_1": 0.9945,
+      "null_detection_acc": 1.0,
+      "overall_decision_acc": 0.9958
+    }
+  },
+  "has_match": {
+    "best_model": "H1_logreg",
+    "threshold_t": 0.1323,
+    "metrics": {
+      "valid": {
+        "H0_score_threshold": {
+          "n_entries": 240,
+          "n_positive": 91,
+          "positive_rate": 0.3792,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "brier": 0.0038,
+          "ece_10bin": 0.026,
+          "threshold": 0.8294,
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "H1_logreg": {
+          "n_entries": 240,
+          "n_positive": 91,
+          "positive_rate": 0.3792,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "brier": 0.0071,
+          "ece_10bin": 0.0186,
+          "threshold": 0.1323,
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "H2_lgbm_calibrated": {
+          "n_entries": 240,
+          "n_positive": 91,
+          "positive_rate": 0.3792,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "brier": 0.0109,
+          "ece_10bin": 0.0176,
+          "threshold": 0.0725,
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "train_oof": {
+        "H0_score_threshold": {
+          "n_entries": 28213,
+          "n_positive": 10617,
+          "positive_rate": 0.3763,
+          "roc_auc": 0.9862,
+          "pr_auc": 0.9675,
+          "brier": 0.0365,
+          "ece_10bin": 0.0125,
+          "threshold": 0.8294,
+          "f1": 0.9184,
+          "precision": 0.9624,
+          "recall": 0.8783
+        },
+        "H1_logreg": {
+          "n_entries": 28213,
+          "n_positive": 10617,
+          "positive_rate": 0.3763,
+          "roc_auc": 0.9978,
+          "pr_auc": 0.9928,
+          "brier": 0.0062,
+          "ece_10bin": 0.0026,
+          "threshold": 0.1323,
+          "f1": 0.9877,
+          "precision": 0.9773,
+          "recall": 0.9984
+        },
+        "H2_lgbm_calibrated": {
+          "n_entries": 28213,
+          "n_positive": 10617,
+          "positive_rate": 0.3763,
+          "roc_auc": 0.9977,
+          "pr_auc": 0.9934,
+          "brier": 0.0051,
+          "ece_10bin": 0.0013,
+          "threshold": 0.0725,
+          "f1": 0.988,
+          "precision": 0.9777,
+          "recall": 0.9986
+        }
+      },
+      "test": {
+        "H1_logreg": {
+          "n_entries": 498,
+          "n_positive": 338,
+          "positive_rate": 0.6787,
+          "roc_auc": 0.9996,
+          "pr_auc": 0.9998,
+          "brier": 0.0049,
+          "ece_10bin": 0.0088,
+          "threshold": 0.1323,
+          "f1": 0.997,
+          "precision": 0.997,
+          "recall": 0.997
+        }
+      }
+    },
+    "top_10_features_gain": {
+      "top1_score": 130846.75,
+      "claimant_score_gap": 99815.05,
+      "top1_doi_eq": 15266.05,
+      "top1_arxiv_eq": 13791.06,
+      "is_best_claimant": 13262.14,
+      "top1_title_char_ngram_cos": 8681.09,
+      "top1_title_word_tfidf_cos": 3758.06,
+      "top1_arxiv_in_raw": 2689.88,
+      "top1_title_tok_jaccard": 1860.85,
+      "top1_year_diff_abs": 1570.23
+    },
+    "suspected_missed_matches_valid": {
+      "n_flagged_ge_min_prob": 0,
+      "min_prob": 0.85,
+      "exported_top_k": 0,
+      "out_path": "data/matching/models/suspected_missed_matches_valid.jsonl"
+    },
+    "suspected_missed_matches_train_oof": {
+      "n_flagged_ge_min_prob": 70,
+      "min_prob": 0.9,
+      "exported_top_k": 70,
+      "out_path": "data/matching/models/suspected_missed_matches_train_oof.jsonl"
+    }
+  },
+  "m5_tuned_params": {
+    "temperature": 0.25,
+    "tau": 0.1,
+    "alpha": 0.3,
+    "valid_mrr5_matchable": 1.0,
+    "valid_mrr5_all": 0.3792,
+    "valid_gated_f1_at_1": 0.9945,
+    "valid_gated_recall_at_1": 0.989,
+    "valid_collision_mrr5": 1.0
+  },
+  "m5_collisions_valid": {
+    "n_collision_groups": 1,
+    "n_collision_entries": 2,
+    "n_matchable_collision_entries": 2,
+    "m4_collision_mrr5": 1.0,
+    "m5_collision_mrr5": 1.0,
+    "m4_collision_hit1": 1.0,
+    "m5_collision_hit1": 1.0,
+    "m4_duplicate_top1_rate": 0.0222,
+    "m5_duplicate_assigned_rate": 0.0
+  },
+  "m5_collisions_train_oof": {
+    "n_collision_groups": 95,
+    "n_collision_entries": 190,
+    "n_matchable_collision_entries": 180,
+    "m4_collision_mrr5": 1.0,
+    "m5_collision_mrr5": 1.0,
+    "m4_collision_hit1": 1.0,
+    "m5_collision_hit1": 1.0,
+    "m4_duplicate_top1_rate": 0.0176,
+    "m5_duplicate_assigned_rate": 0.0
+  },
+  "train_oof_M5": {
+    "n_entries": 28213,
+    "n_matchable": 10617,
+    "n_no_match": 17596,
+    "oracle_ceiling": 0.3763,
+    "mrr5_all": 0.3762,
+    "mrr5_matchable": 0.9997,
+    "hit1_matchable": 0.9994,
+    "hit5_matchable": 1.0,
+    "gated_precision_at_1": 0.9775,
+    "gated_recall_at_1": 0.9898,
+    "gated_f1_at_1": 0.9836,
+    "null_detection_acc": 0.9864,
+    "overall_decision_acc": 0.9877
+  },
+  "top_10_stage1_features_gain": {
+    "raw_cand_surname_hit": 133566.18,
+    "raw_cand_title_cov": 75191.93,
+    "first_surname_jw": 57966.91,
+    "surname_containment": 35697.39,
+    "title_bm25_rr": 33356.5,
+    "doi_eq": 12245.07,
+    "first_surname_eq": 9660.81,
+    "arxiv_eq": 4731.72,
+    "id_conflict": 3411.36,
+    "year_diff_abs": 972.39
+  },
+  "test_ladder": {
+    "B1_lexical": {
+      "n_entries": 498,
+      "n_matchable": 338,
+      "n_no_match": 160,
+      "oracle_ceiling": 0.6787,
+      "mrr5_all": 0.6747,
+      "mrr5_matchable": 0.9941,
+      "hit1_matchable": 0.9882,
+      "hit5_matchable": 1.0
+    },
+    "M3_logreg": {
+      "n_entries": 498,
+      "n_matchable": 338,
+      "n_no_match": 160,
+      "oracle_ceiling": 0.6787,
+      "mrr5_all": 0.6747,
+      "mrr5_matchable": 0.9941,
+      "hit1_matchable": 0.9882,
+      "hit5_matchable": 1.0
+    },
+    "M4_lgbm_rank": {
+      "n_entries": 498,
+      "n_matchable": 338,
+      "n_no_match": 160,
+      "oracle_ceiling": 0.6787,
+      "mrr5_all": 0.6747,
+      "mrr5_matchable": 0.9941,
+      "hit1_matchable": 0.9882,
+      "hit5_matchable": 1.0,
+      "gated_precision_at_1": 0.9852,
+      "gated_recall_at_1": 0.9852,
+      "gated_f1_at_1": 0.9852,
+      "null_detection_acc": 0.9938,
+      "overall_decision_acc": 0.988
+    },
+    "M5_collective": {
+      "n_entries": 498,
+      "n_matchable": 338,
+      "n_no_match": 160,
+      "oracle_ceiling": 0.6787,
+      "mrr5_all": 0.6747,
+      "mrr5_matchable": 0.9941,
+      "hit1_matchable": 0.9882,
+      "hit5_matchable": 1.0,
+      "gated_precision_at_1": 0.9881,
+      "gated_recall_at_1": 0.9852,
+      "gated_f1_at_1": 0.9867,
+      "null_detection_acc": 1.0,
+      "overall_decision_acc": 0.99
+    }
+  },
+  "m5_collisions_test": {
+    "n_collision_groups": 0,
+    "n_collision_entries": 0,
+    "n_matchable_collision_entries": 0,
+    "m4_collision_mrr5": 0.0,
+    "m5_collision_mrr5": 0.0,
+    "m4_collision_hit1": 0.0,
+    "m5_collision_hit1": 0.0,
+    "m4_duplicate_top1_rate": 0.0,
+    "m5_duplicate_assigned_rate": 0.0
+  },
+  "stress_benchmark": {
+    "real_no_id_ablation": {
+      "n_features": 32,
+      "dropped_cols": [
+        "arxiv_eq",
+        "arxiv_in_raw",
+        "doi_eq",
+        "doi_in_raw",
+        "title_exact"
+      ],
+      "B1_no_id": {
+        "n_entries": 240,
+        "n_matchable": 91,
+        "n_no_match": 149,
+        "oracle_ceiling": 0.3792,
+        "mrr5_all": 0.3792,
+        "mrr5_matchable": 1.0,
+        "hit1_matchable": 1.0,
+        "hit5_matchable": 1.0
+      },
+      "M3_no_id": {
+        "n_entries": 240,
+        "n_matchable": 91,
+        "n_no_match": 149,
+        "oracle_ceiling": 0.3792,
+        "mrr5_all": 0.3792,
+        "mrr5_matchable": 1.0,
+        "hit1_matchable": 1.0,
+        "hit5_matchable": 1.0
+      },
+      "M4_no_id": {
+        "n_entries": 240,
+        "n_matchable": 91,
+        "n_no_match": 149,
+        "oracle_ceiling": 0.3792,
+        "mrr5_all": 0.3792,
+        "mrr5_matchable": 1.0,
+        "hit1_matchable": 1.0,
+        "hit5_matchable": 1.0,
+        "gated_precision_at_1": 1.0,
+        "gated_recall_at_1": 1.0,
+        "gated_f1_at_1": 1.0,
+        "null_detection_acc": 1.0,
+        "overall_decision_acc": 1.0
+      },
+      "M5_no_id": {
+        "n_entries": 240,
+        "n_matchable": 91,
+        "n_no_match": 149,
+        "oracle_ceiling": 0.3792,
+        "mrr5_all": 0.3792,
+        "mrr5_matchable": 1.0,
+        "hit1_matchable": 1.0,
+        "hit5_matchable": 1.0,
+        "gated_precision_at_1": 1.0,
+        "gated_recall_at_1": 0.989,
+        "gated_f1_at_1": 0.9945,
+        "null_detection_acc": 1.0,
+        "overall_decision_acc": 0.9958
+      },
+      "m5_tuned_params": {
+        "temperature": 0.25,
+        "tau": 0.15,
+        "alpha": 0.3,
+        "valid_mrr5_matchable": 1.0,
+        "valid_mrr5_all": 0.3792,
+        "valid_gated_f1_at_1": 0.9945,
+        "valid_gated_recall_at_1": 0.989,
+        "valid_collision_mrr5": 0.0
+      },
+      "m5_collisions": {
+        "n_collision_groups": 0,
+        "n_collision_entries": 0,
+        "n_matchable_collision_entries": 0,
+        "m4_collision_mrr5": 0.0,
+        "m5_collision_mrr5": 0.0,
+        "m4_collision_hit1": 0.0,
+        "m5_collision_hit1": 0.0,
+        "m4_duplicate_top1_rate": 0.0,
+        "m5_duplicate_assigned_rate": 0.0
+      },
+      "has_match_valid": {
+        "n_entries": 240,
+        "n_positive": 91,
+        "positive_rate": 0.3792,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "brier": 0.0053,
+        "ece_10bin": 0.0134,
+        "threshold": 0.2235,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "top_10_features_gain": {
+        "raw_cand_surname_hit": 138702.63,
+        "raw_cand_title_cov": 115499.67,
+        "surname_containment": 87434.42,
+        "first_surname_jw": 78907.38,
+        "title_bm25_rr": 42647.66,
+        "first_surname_eq": 16608.32,
+        "id_conflict": 9183.0,
+        "year_diff_abs": 2382.02,
+        "raw_cand_year_hit": 1435.04,
+        "year_diff_arxiv": 629.0
+      }
+    },
+    "asymmetric_hard_stress": {
+      "note": "Controlled non-rank-preserving hard-citation stress test: IDs masked + 20% title-missing + 25% retitled preprint + 15% hard distractor",
+      "B1_no_id": {
+        "n_entries": 240,
+        "n_matchable": 91,
+        "n_no_match": 149,
+        "oracle_ceiling": 0.3792,
+        "mrr5_all": 0.2815,
+        "mrr5_matchable": 0.7425,
+        "hit1_matchable": 0.5495,
+        "hit5_matchable": 0.989
+      },
+      "M3_no_id": {
+        "n_entries": 240,
+        "n_matchable": 91,
+        "n_no_match": 149,
+        "oracle_ceiling": 0.3792,
+        "mrr5_all": 0.3337,
+        "mrr5_matchable": 0.88,
+        "hit1_matchable": 0.7692,
+        "hit5_matchable": 1.0
+      },
+      "M4_no_id": {
+        "n_entries": 240,
+        "n_matchable": 91,
+        "n_no_match": 149,
+        "oracle_ceiling": 0.3792,
+        "mrr5_all": 0.3001,
+        "mrr5_matchable": 0.7916,
+        "hit1_matchable": 0.6264,
+        "hit5_matchable": 1.0,
+        "gated_precision_at_1": 0.8525,
+        "gated_recall_at_1": 0.5714,
+        "gated_f1_at_1": 0.6842,
+        "null_detection_acc": 1.0,
+        "overall_decision_acc": 0.8375
+      },
+      "M5_no_id": {
+        "n_entries": 240,
+        "n_matchable": 91,
+        "n_no_match": 149,
+        "oracle_ceiling": 0.3792,
+        "mrr5_all": 0.308,
+        "mrr5_matchable": 0.8123,
+        "hit1_matchable": 0.6593,
+        "hit5_matchable": 1.0,
+        "gated_precision_at_1": 0.9245,
+        "gated_recall_at_1": 0.5385,
+        "gated_f1_at_1": 0.6806,
+        "null_detection_acc": 1.0,
+        "overall_decision_acc": 0.825
+      },
+      "m5_tuned_params": {
+        "temperature": 0.5,
+        "tau": 0.25,
+        "alpha": 0.8,
+        "valid_mrr5_matchable": 0.8123,
+        "valid_mrr5_all": 0.308,
+        "valid_gated_f1_at_1": 0.6806,
+        "valid_gated_recall_at_1": 0.5385,
+        "valid_collision_mrr5": 0.75
+      },
+      "m5_collisions": {
+        "n_collision_groups": 2,
+        "n_collision_entries": 4,
+        "n_matchable_collision_entries": 4,
+        "m4_collision_mrr5": 0.75,
+        "m5_collision_mrr5": 0.75,
+        "m4_collision_hit1": 0.5,
+        "m5_collision_hit1": 0.5,
+        "m4_duplicate_top1_rate": 0.0678,
+        "m5_duplicate_assigned_rate": 0.0
+      },
+      "has_match_stress": {
+        "n_entries": 240,
+        "n_positive": 91,
+        "positive_rate": 0.3792,
+        "roc_auc": 0.987,
+        "pr_auc": 0.9792,
+        "brier": 0.1365,
+        "ece_10bin": 0.1662,
+        "threshold": 0.2235,
+        "f1": 0.8026,
+        "precision": 1.0,
+        "recall": 0.6703
+      }
+    }
+  }
+}
