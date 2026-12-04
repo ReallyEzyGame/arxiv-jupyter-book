@@ -103,4 +103,4 @@ ghp-import -n -p -f _build/html
 2. Ở mục **Build and deployment**, chọn:
    - **Source:** `Deploy from a branch`
    - **Branch:** `gh-pages` — thư mục `/ (root)` → nhấn **Save**.
-3. Đợi khoảng 1–2 phút và truy cập [https://reallyezygame.github.io/arxiv-jupyter-book/](https://reallyezygame.github.io/arxiv-jupyter-book/).
+3. Đợi khoảng 1–2 phút và truy cập [https://<your_name>.github.io/<your_project>/](https://<your_name>.github.io/<your_project>/).
