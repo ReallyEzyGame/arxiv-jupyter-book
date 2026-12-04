@@ -53,3 +53,10 @@ Phân vùng được giao của nhóm gồm **15.000 bài báo arXiv** (nhóm 3 
 | **Milestone 1 — Crawling** | Kiến trúc crawler đa luồng, thống kê kho nguồn 5.000 bài và benchmark Google Colab CPU-only |
 | **Milestone 2 — Parsing** | Phân tích cây phân cấp LaTeX, chuẩn hóa BibTeX và khử trùng lặp 2 mức |
 | **Milestone 3 — Matching** | Kỹ thuật đặc trưng, thang mô hình học máy cổ điển (`B1`–`M5`), đánh giá $\text{MRR}@5$ và xuất bản Hugging Face |
+
+
+## Link Github
+
+**Mã nguồn Project:** https://github.com/Thuan54/arxiv-citation.git
+
+**Mã nguồn Jupyter Book:** https://github.com/ReallyEzyGame/arxiv-jupyter-book.git
